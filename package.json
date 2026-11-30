@@ -1,0 +1,35 @@
+{
+  "name": "claudegate",
+  "version": "0.3.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0",
+    "terminal": "tsx terminal-server.ts",
+    "codespace": "bash scripts/start-codespace.sh",
+    "hash-password": "node scripts-hash-password.mjs"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/xterm": "^5.5.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "better-sqlite3": "^11.8.1",
+    "jose": "^5.9.6",
+    "next": "^16.4.0",
+    "node-pty": "^1.0.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.2.0",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  }
+}
